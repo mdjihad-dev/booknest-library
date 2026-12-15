@@ -1,8 +1,11 @@
+import BookTitle from "./bookTitle/BookTitle";
+import SelectedCard from "./selectedCard/SelectedCard";
 
 const BookPage = () => {
     return (
-        <div>
-            <h1>Book Page</h1>
+        <div className="sm:px-6 lg:px-8">
+            <BookTitle/>
+            <SelectedCard/>
         </div>
     );
 };

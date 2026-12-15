@@ -1,0 +1,84 @@
+
+[
+  {
+    "id": 1,
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "image": "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg",
+    "tags": ["Self Improvement", "Habits"],
+    "category": "Self Development",
+    "rating": 4.9
+  },
+  {
+    "id": 2,
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "image": "https://covers.openlibrary.org/b/isbn/9780857197689-L.jpg",
+    "tags": ["Finance", "Psychology"],
+    "category": "Finance",
+    "rating": 4.8
+  },
+  {
+    "id": 3,
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "image": "https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg",
+    "tags": ["Dreams", "Inspiration"],
+    "category": "Fiction",
+    "rating": 4.7
+  },
+  {
+    "id": 4,
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "image": "https://covers.openlibrary.org/b/isbn/9781455586691-L.jpg",
+    "tags": ["Focus", "Productivity"],
+    "category": "Productivity",
+    "rating": 4.8
+  },
+  {
+    "id": 5,
+    "title": "Rich Dad Poor Dad",
+    "author": "Robert T. Kiyosaki",
+    "image": "https://covers.openlibrary.org/b/isbn/9781612680194-L.jpg",
+    "tags": ["Money", "Investment"],
+    "category": "Finance",
+    "rating": 4.6
+  },
+  {
+    "id": 6,
+    "title": "Ikigai",
+    "author": "Hector Garcia and Francesc Miralles",
+    "image": "https://covers.openlibrary.org/b/isbn/9780143130727-L.jpg",
+    "tags": ["Purpose", "Happiness"],
+    "category": "Personal Growth",
+    "rating": 4.7
+  },
+  {
+    "id": 7,
+    "title": "The 7 Habits of Highly Effective People",
+    "author": "Stephen R. Covey",
+    "image": "https://covers.openlibrary.org/b/isbn/9781982137274-L.jpg",
+    "tags": ["Leadership", "Success"],
+    "category": "Leadership",
+    "rating": 4.8
+  },
+  {
+    "id": 8,
+    "title": "The Kite Runner",
+    "author": "Khaled Hosseini",
+    "image": "https://covers.openlibrary.org/b/isbn/9781594631931-L.jpg",
+    "tags": ["Friendship", "Life"],
+    "category": "Fiction",
+    "rating": 4.9
+  },
+  {
+    "id": 9,
+    "title": "The Lean Startup",
+    "author": "Eric Ries",
+    "image": "https://covers.openlibrary.org/b/isbn/9780307887894-L.jpg",
+    "tags": ["Startup", "Innovation"],
+    "category": "Business",
+    "rating": 4.6
+  }
+]

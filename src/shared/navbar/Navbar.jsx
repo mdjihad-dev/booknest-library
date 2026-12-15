@@ -53,7 +53,7 @@ const Navbar = () => {
     return (
         <header className="mt-4 sticky top-0 z-50 w-full bg-base-100">
 
-            <div className="navbar relative mx-auto min-h-16 max-w-7xl px-4  sm:px-6 lg:px-8">
+            <div className="navbar relative mx-auto min-h-16 max-w-7xl px-4 sm:px-6 lg:px-8">
 
                 {/* Navbar Start: Mobile Button & Logo */}
                 <div className="navbar-start flex-1">

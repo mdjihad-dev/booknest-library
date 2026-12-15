@@ -1,0 +1,18 @@
+
+const SelectedCard = () => {
+
+    return (
+        <div>
+            {/* name of each tab group should be unique */}
+            <div className="tabs tabs-border">
+                <input type="radio" name="my_tabs_2" className="tab" aria-label="Read Books" />
+                <div className="tab-content border-base-300 bg-base-100 p-10">Tab content 1</div>
+
+                <input type="radio" name="my_tabs_2" className="tab" aria-label="Wishlist Books" defaultChecked />
+                <div className="tab-content border-base-300 bg-base-100 p-10">Tab content 2</div>
+            </div>
+        </div>
+    );
+};
+
+export default SelectedCard;
