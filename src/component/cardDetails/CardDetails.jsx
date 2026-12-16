@@ -1,5 +1,7 @@
 
-import { useLoaderData } from "react-router";
+import { useContext, useState } from "react";
+import { NavLink, useLoaderData } from "react-router";
+import Context, { GlobalContext } from "../../context/Context";
 
 const CardDetails = () => {
 
@@ -13,6 +15,8 @@ const CardDetails = () => {
         tags = [],
         rating
     } = cardData;
+
+    const { handleReadBook, handleWishList} = useContext(GlobalContext);
 
     return (
         <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
@@ -113,13 +117,19 @@ const CardDetails = () => {
                     {/* Action Buttons */}
                     <div className="mt-7 flex flex-wrap items-center gap-3">
 
-                        <button className="btn btn-outline border-gray-300 px-7 text-base font-semibold text-[#131313] hover:bg-gray-100">
+                        <button onClick={() => handleReadBook(cardData)} className="btn btn-outline border-gray-300 px-7 text-base font-semibold text-[#131313] hover:bg-gray-100">
                             Read
                         </button>
 
-                        <button className="btn border-none bg-[#50B8C8] px-7 text-base font-semibold text-white hover:bg-[#3DA7B8]">
+                        <button onClick={() => handleWishList(cardData)} className="btn border-none bg-[#50B8C8] px-7 text-base font-semibold text-white hover:bg-[#3DA7B8]">
                             Wishlist
                         </button>
+
+                        <NavLink to={'/'}>
+                            <button  className="btn border-none bg-primary px-7 text-base font-semibold text-white hover:bg-[#3DA7B8]">
+                                Back To Home
+                            </button>
+                        </NavLink>
 
                     </div>
 
